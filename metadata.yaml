@@ -1,0 +1,6 @@
+name: astrbot_plugin_real_emoji
+display_name: Real Emoji
+desc: 根据会话投喂账本为正常对话提供本轮上下文。
+version: v0.1.0
+author: Real Emoji contributors
+astrbot_version: "==4.30.3"

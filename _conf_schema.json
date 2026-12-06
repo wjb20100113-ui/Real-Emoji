@@ -1,0 +1,5 @@
+{
+  "capacity": {"type":"int","description":"饱食容量（可调工程默认值，单位：份）","default":6},
+  "seconds_per_portion": {"type":"int","description":"回落一份所需秒数（可调工程默认值）","default":1800},
+  "verified_adult_senders": {"type":"list","items":{"type":"string"},"description":"仅供管理员本地填写的已核实成年发送者，格式为平台实例ID:发送者ID。默认空。","default":[]}
+}
